@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Michael Smith - Real Estate | Houses & Land For Sale USA</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#f5f5f5;color:#222}
+header{background:#0a1931;color:white;padding:25px 20px;text-align:center}
+.logo{width:90px;height:90px;background:#ffd700;color:#0a1931;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:36px;font-weight:bold;margin:0 auto 10px;border:4px solid white}
+header h1{font-size:28px}
+header p{color:#ffd700;margin-top:5px}
+.hero{background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),url('https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=1200');background-size:cover;background-position:center;color:white;padding:60px 20px;text-align:center}
+.hero h2{font-size:32px}
+.btn{display:inline-block;padding:12px 25px;border-radius:25px;text-decoration:none;font-weight:bold;margin:5px}
+.btn-green{background:#25D366;color:white}
+.btn-gold{background:#ffd700;color:#000}
+.container{max-width:1000px;margin:auto;padding:20px}
+.card{background:white;border-radius:15px;overflow:hidden;margin-bottom:25px;box-shadow:0 5px 15px rgba(0,0,0,.1)}
+.card img{width:100%;height:250px;object-fit:cover}
+.card-body{padding:20px}
+.price{color:#0a9a00;font-size:24px;font-weight:bold;margin:8px 0}
+.badge{background:#ffeaa7;padding:4px 10px;border-radius:20px;font-size:12px;font-weight:bold}
+.pay-box{background:#f0f0ff;padding:25px;border-radius:15px;border:2px solid #6a00ff;max-width:800px;margin:20px auto;text-align:center}
+.wallet-addr{background:white;padding:15px;border-radius:10px;margin:15px 0;word-break:break-all;font-weight:bold;border:1px dashed #6a00ff;font-size:14px}
+.copy-btn{background:#6a00ff;color:white;border:none;padding:12px 25px;border-radius:25px;font-weight:bold;cursor:pointer}
+.bank-box{background:#eaffea;padding:25px;border-radius:15px;border:2px solid #25D366;max-width:800px;margin:20px auto;text-align:center}
+footer{background:#0a1931;color:white;text-align:center;padding:25px;margin-top:30px}
+input,select,textarea{width:100%;padding:12px;margin:8px 0;border:1px solid #ddd;border-radius:10px}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">MS</div>
+<h1>MICHAEL SMITH REAL ESTATE</h1>
+<p>Trusted Houses, Land & Investment Properties | USA Only</p>
+</header>
+<div class="hero">
+<h2>Buy Your Dream House in USA Today</h2>
+<p>Verified Properties • Flexible Payment • 5% Discount For Crypto Payment</p>
+<a class="btn btn-green" href="https://wa.me/447761892733?text=Hi%20Michael%2C%20I%20want%20to%20buy%20a%20house%20in%20USA">Chat On WhatsApp</a>
+<a class="btn btn-gold" href="#properties">View Properties ↓</a>
+</div>
+<div class="container" id="properties">
+<h2 style="text-align:center;margin-bottom:20px;">🔥 Hot Properties in USA</h2>
+<div class="card"><img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=800"><div class="card-body"><span class="badge">FOR SALE • HOUSTON, TEXAS</span><h3>4 Bedroom House - Houston, Texas</h3><p>📍 Houston, Texas, USA | 4 Bed, 4 Bath, Garage, Garden</p><div class="price">$90,000</div><a class="btn btn-green" href="https://wa.me/447761892733?text=Hi%20Michael%2C%20I%20want%20the%20Houston%20House">I Want This House</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=800"><div class="card-body"><span class="badge">FOR SALE • ATLANTA, GEORGIA</span><h3>3 Bedroom House - Atlanta, Georgia</h3><p>📍 Atlanta, Georgia, USA | 3 Bed, 2 Bath, Fenced</p><div class="price">$75,000</div><a class="btn btn-green" href="https://wa.me/447761892733?text=Hi%20Michael%2C%20I%20want%20the%20Atlanta%20House">I Want This House</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800"><div class="card-body"><span class="badge">LAND • MIAMI, FLORIDA</span><h3>Full Plot of Land - Miami, Florida</h3><p>📍 Miami, Florida, USA | 600sqm, Titled, Ready to Build</p><div class="price">$18,000</div><a class="btn btn-green" href="https://wa.me/447761892733?text=Hi%20Michael%2C%20I%20want%20the%20Miami%20Land">I Want This Land</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800"><div class="card-body"><span class="badge">FOR SALE • DALLAS, TEXAS</span><h3>5 Bedroom Luxury House - Dallas, Texas</h3><p>📍 Dallas, Texas, USA | 5 Bed, 5 Bath, Pool, 2 Garages</p><div class="price">$120,000</div><a class="btn btn-green" href="https://wa.me/447761892733?text=Hi%20Michael%2C%20I%20want%20the%20Dallas%20House">I Want This House</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=800"><div class="card-body"><span class="badge">FOR SALE • CHICAGO, ILLINOIS</span><h3>4 Bedroom Family House - Chicago, Illinois</h3><p>📍 Chicago, Illinois, USA | 4 Bed, 3 Bath, Basement</p><div class="price">$95,000</div><a class="btn btn-green" href="https://wa.me/447761892733?text=Hi%20Michael%2C%20I%20want%20the%20Chicago%20House">I Want This House</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800"><div class="card-body"><span class="badge">FOR SALE • NEW YORK</span><h3>3 Bedroom Apartment - New York</h3><p>📍 New York, USA | 3 Bed, 2 Bath, City View, Security</p><div class="price">$150,000</div><a class="btn btn-green" href="https://wa.me/447761892733?text=Hi%20Michael%2C%20I%20want%20the%20New%20York%20Apartment">I Want This House</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=800"><div class="card-body"><span class="badge">FOR SALE • LOS ANGELES, CALIFORNIA</span><h3>4 Bedroom Modern Villa - Los Angeles, California</h3><p>📍 Los Angeles, California, USA | 4 Bed, 4 Bath, Pool, Smart Home</p><div class="price">$180,000</div><a class="btn btn-green" href="https://wa.me/447761892733?text=Hi%20Michael%2C%20I%20want%20the%20Los%20Angeles%20Villa">I Want This House</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=800"><div class="card-body"><span class="badge">FOR SALE • PHOENIX, ARIZONA</span><h3>3 Bedroom Desert House - Phoenix, Arizona</h3><p>📍 Phoenix, Arizona, USA | 3 Bed, 2 Bath, Solar Power</p><div class="price">$85,000</div><a class="btn btn-green" href="https://wa.me/447761892733?text=Hi%20Michael%2C%20I%20want%20the%20Phoenix%20House">I Want This House</a></div></div>
+<div class="pay-box"><h3>🪙 Pay With Trust Wallet - Crypto</h3><p>USDT (TRC20) - Tron Network - Fee is $1 only</p><div class="wallet-addr"><span id="walletAddr">TAnv51w5YD4wUdnjPoWsWFAm1CtsMK3KDY</span></div><button class="copy-btn" onclick="copyWallet()">📋 Copy Wallet Address</button><p style="font-size:13px;margin-top:12px;line-height:1.6;">1. Copy address<br>2. Open Trust Wallet -> Send -> USDT -> TRC20<br>3. Paste address, send amount in USD<br>4. Screenshot receipt & send to WhatsApp</p><p style="color:#6a00ff;font-weight:bold;">✅ 5% Extra Discount if you pay with Crypto!</p><a class="btn btn-green" href="https://wa.me/447761892733?text=Hi%20Michael%2C%20I%20don%20pay%20with%20Crypto%20USDT">I Don Pay - Confirm</a></div>
+<div class="bank-box"><h3>🏦 Pay With Bank Transfer (USD)</h3><p>Account Name: Michael Smith | Currency: USD Only</p><a class="btn btn-green" href="https://wa.me/447761892733?text=Hi%20Michael%2C%20I%20want%20bank%20details">Get Bank Details</a></div>
+</div>
+<footer><div class="logo" style="width:60px;height:60px;font-size:22px;">MS</div><h3>Michael Smith Real Estate</h3><p>WhatsApp: +44 7761 892733</p><p style="font-size:13px;color:#aaa;">© 2026 Michael Smith. All properties in USA. All prices in USD.</p></footer>
+<script>
+function copyWallet(){const addr=document.getElementById('walletAddr').innerText;navigator.clipboard.writeText(addr);alert('Wallet address copied!');}
+</script>
+</body>
+</html>
